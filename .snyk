@@ -1,5 +1,20 @@
 # Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
-
 version: v1.25.0
-ignore: {}
+# ignores vulnerabilities until expiry date; change duration by modifying expiry date
+ignore:
+  SNYK-JS-KNEX-23786814:
+    - '*':
+        reason: No current fix available
+        expires: 2027-01-08T00:00:00.000Z
+        created: 2026-12-21T12:06:00.000Z
+  SNYK-JS-KNEX-23786817:
+    - '*':
+        reason: No current fix available
+        expires: 2027-01-08T00:00:00.000Z
+        created: 2026-12-21T12:06:00.000Z
+  SNYK-JS-KNEX-23786820:
+    - '*':
+        reason: No current fix available
+        expires: 2027-01-08T00:00:00.000Z
+        created: 2026-12-21T12:06:00.000Z
 patch: {}
